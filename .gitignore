@@ -1,0 +1,46 @@
+# ── File upload (data runtime, jangan di-commit) ──
+uploads/*
+!uploads/.gitkeep
+
+# ── Database dump & backup ──
+*.sql
+*.sql.gz
+*.dump
+
+# ── Dokumen (file laporan/skripsi, bukan kode) ──
+*.docx
+*.doc
+*.pdf
+*.xlsx
+*.xls
+
+# ── Environment & konfigurasi lokal ──
+.env
+.env.local
+config/database.local.php
+
+# ── Dependency manager (jika nanti pakai Composer) ──
+/vendor/
+composer.phar
+
+# ── Log & cache ──
+*.log
+*.cache
+error_log
+
+# ── File sementara / editor ──
+*.tmp
+*.bak
+*.swp
+*~
+
+# ── IDE / editor ──
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ── OS ──
+.DS_Store
+Thumbs.db
+desktop.ini

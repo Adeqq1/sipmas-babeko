@@ -100,9 +100,6 @@ try {
                             <a href="auth/register.php" class="btn btn-sky btn-lg px-4 fw-semibold">
                                 <i class="bi bi-pencil-square me-2"></i>Buat Pengaduan Sekarang
                             </a>
-                            <a href="auth/login.php" class="btn btn-outline-light btn-lg px-4">
-                                <i class="bi bi-box-arrow-in-right me-2"></i>Login Masyarakat
-                            </a>
                         <?php endif; ?>
                     </div>
                 </div>

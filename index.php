@@ -17,10 +17,10 @@ try {
         FROM pengaduan
     ");
     $row = $stmt->fetch();
-    if ($row) {
-        $stats['total']    = (int) ($row['total'] ?? 0);
-        $stats['diproses'] = (int) ($row['diproses'] ?? 0);
-        $stats['selesai']  = (int) ($row['selesai'] ?? 0);
+    if (is_array($row)) {
+        $stats['total']    = isset($row['total']) ? (int) $row['total'] : 0;
+        $stats['diproses'] = isset($row['diproses']) ? (int) $row['diproses'] : 0;
+        $stats['selesai']  = isset($row['selesai']) ? (int) $row['selesai'] : 0;
     }
 } catch (PDOException $e) {
     // Biarkan 0 jika tabel belum diisi
